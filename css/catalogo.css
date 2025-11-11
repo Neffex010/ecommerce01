@@ -1,0 +1,203 @@
+/* Estilos específicos para catalogo.php */
+
+/* Fondo de la página */
+body {
+    background-color: #1a202c !important;
+    color: #e2e8f0;
+}
+
+html {
+    background-color: #1a202c;
+}
+
+/* Contenedor principal */
+.catalog-container {
+    max-width: 1200px;
+}
+
+/* Tarjetas de productos */
+.product-preview {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    background: linear-gradient(135deg, #2d3748 0%, #4a5568 100%);
+    border: 1px solid #4a5568;
+    border-radius: 15px;
+    height: 100%;
+}
+
+.product-preview:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+
+.producto-item {
+    transition: opacity 0.3s ease;
+}
+
+/* Textos visibles en tarjetas */
+.card-title, .card-text {
+    color: #e2e8f0 !important;
+}
+
+.text-light {
+    color: #e2e8f0 !important;
+}
+
+.text-primary {
+    color: #63b3ed !important;
+}
+
+/* Botones */
+.btn-success {
+    background: linear-gradient(135deg, #48bb78 0%, #38a169 100%);
+    border: none;
+    border-radius: 25px;
+    padding: 10px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.btn-success:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(72, 187, 120, 0.4);
+}
+
+.btn-outline-primary {
+    border-radius: 25px;
+    padding: 8px 15px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    border-color: #63b3ed;
+    color: #63b3ed;
+}
+
+.btn-outline-primary:hover {
+    background-color: #63b3ed;
+    border-color: #63b3ed;
+    color: #1a202c;
+}
+
+/* Estilos para el modal de productos */
+.modal-content {
+    background: linear-gradient(135deg, #2d3748 0%, #4a5568 100%);
+    border: 1px solid #4a5568;
+    border-radius: 15px;
+    color: #e2e8f0;
+}
+
+.modal-header {
+    border-bottom: 1px solid #4a5568;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border-radius: 15px 15px 0 0;
+}
+
+.modal-footer {
+    border-top: 1px solid #4a5568;
+}
+
+.modal-title {
+    color: #ffffff;
+    font-weight: 600;
+}
+
+.modal-body {
+    color: #e2e8f0;
+}
+
+/* Badges de categorías */
+.badge {
+    font-size: 0.75em;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-weight: 600;
+}
+
+.bg-warning { 
+    background-color: #d69e2e !important; 
+    color: #1a202c !important;
+}
+
+.bg-danger { 
+    background-color: #e53e3e !important; 
+    color: #ffffff !important;
+}
+
+.bg-info { 
+    background-color: #3182ce !important; 
+    color: #ffffff !important;
+}
+
+.bg-success { 
+    background-color: #38a169 !important; 
+    color: #ffffff !important;
+}
+
+.bg-secondary { 
+    background-color: #718096 !important; 
+    color: #ffffff !important;
+}
+
+/* Filtros y búsqueda */
+#buscador, #filtro-categoria, #filtro-precio {
+    background-color: #4a5568;
+    border: 1px solid #718096;
+    color: #e2e8f0;
+    border-radius: 10px;
+    padding: 12px;
+}
+
+#buscador:focus, #filtro-categoria:focus, #filtro-precio:focus {
+    background-color: #4a5568;
+    border-color: #63b3ed;
+    color: #e2e8f0;
+    box-shadow: 0 0 0 0.2rem rgba(99, 179, 237, 0.25);
+}
+
+/* Alertas */
+.alert {
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #2d3748 0%, #4a5568 100%);
+    color: #e2e8f0;
+}
+
+.alert-warning {
+    border-left: 4px solid #d69e2e;
+}
+
+.alert-info {
+    border-left: 4px solid #3182ce;
+}
+
+/* Títulos */
+h2 {
+    color: #e2e8f0;
+    font-weight: 700;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+/* Imágenes de productos */
+.card-img-top {
+    border-radius: 15px 15px 0 0;
+}
+
+/* Mensaje sin resultados */
+#sin-resultados .alert {
+    background: linear-gradient(135deg, #2d3748 0%, #4a5568 100%);
+    border-left: 4px solid #3182ce;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .product-preview {
+        margin-bottom: 20px;
+    }
+    
+    #buscador, #filtro-categoria, #filtro-precio {
+        margin-bottom: 10px;
+    }
+}
+
+/* Efectos de transición suaves */
+* {
+    transition: color 0.2s ease, background-color 0.2s ease;
+}

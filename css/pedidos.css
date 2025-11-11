@@ -1,0 +1,103 @@
+/* 🎨 Estilos mejorados para pedidos.php */
+
+/* Fondo general oscuro y texto claro */
+html, body {
+    background-color: #1a202c !important; /* Fondo principal */
+    color: #e2e8f0; /* Texto base */
+    font-family: 'Inter', sans-serif;
+}
+.card-header.bg-dark.text-white h5 {
+    color: #000000 !important;
+}
+
+
+/* 🧱 Tarjetas */
+.card {
+    background: linear-gradient(135deg, #2d3748 0%, #4a5568 100%);
+    border: 1px solid #4a5568;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3); /* Añade profundidad */
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+}
+
+/* 🏷️ Cabecera de las tarjetas */
+.card-header {
+    background: linear-gradient(135deg, #e2e8f0 0%, #cbd5e0 100%); /* Fondo claro */
+    border-radius: 15px 15px 0 0 !important;
+    border: none;
+    color: #000000; /* Texto negro para buen contraste */
+    font-weight: 700;
+}
+
+/* 📊 Tablas */
+.table {
+    color: #e2e8f0;
+    margin-bottom: 0;
+    border-collapse: separate;
+    border-spacing: 0;
+}
+
+.table th {
+    background-color: #edf2f7; /* Fondo claro */
+    color: #000000; /* Texto negro */
+    border-bottom: 2px solid #4a5568;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.table td {
+    border-bottom: 1px solid #4a5568;
+    vertical-align: middle;
+}
+
+/* Efecto hover */
+.table-hover tbody tr:hover {
+    background-color: rgba(255, 255, 255, 0.08);
+}
+
+/* 🔖 Badges */
+.badge {
+    font-size: 0.8em;
+    padding: 6px 12px;
+    border-radius: 12px;
+    font-weight: 600;
+}
+
+/* 🌈 Colores de estado */
+.bg-warning  { background-color: #d69e2e !important; color: #1a202c; }
+.bg-success  { background-color: #38a169 !important; color: #fff; }
+.bg-danger   { background-color: #e53e3e !important; color: #fff; }
+.bg-secondary{ background-color: #718096 !important; color: #fff; }
+
+/* 🔘 Botones */
+.btn-outline-primary {
+    border-radius: 20px;
+    padding: 5px 15px;
+    font-size: 0.9em;
+    transition: all 0.3s ease;
+    border: 1px solid #63b3ed;
+    color: #63b3ed;
+    background: transparent;
+}
+
+.btn-outline-primary:hover {
+    background-color: #63b3ed;
+    color: #1a202c;
+    transform: translateY(-2px);
+}
+
+/* 💬 Alertas */
+.alert-info {
+    background: linear-gradient(135deg, #63b3ed 0%, #4299e1 100%);
+    border: none;
+    border-radius: 15px;
+    color: white;
+    padding: 15px;
+    font-weight: 500;
+}

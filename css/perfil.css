@@ -1,0 +1,69 @@
+/* Estilos específicos para perfil.php */
+body {
+    background-color: #1a202c !important;
+    color: #e2e8f0;
+}
+
+html {
+    background-color: #1a202c;
+}
+.card {
+    background: linear-gradient(135deg, #2d3748 0%, #4a5568 100%);
+    border: 1px solid #4a5568;
+    border-radius: 15px;
+    color: #e2e8f0; /* ← AGREGAR ESTO */
+}
+
+.card-header {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border-radius: 15px 15px 0 0 !important;
+    border: none;
+}
+
+.card-body {
+    color: #e2e8f0 !important; /* ← AGREGAR ESTO */
+}
+
+.shadow-sm {
+    box-shadow: 0 4px 25px rgba(0, 0, 0, 0.3) !important;
+}
+
+.row.mb-3 {
+    padding: 12px 0;
+    border-bottom: 1px solid #4a5568;
+}
+
+.row.mb-3:last-of-type {
+    border-bottom: none;
+}
+
+strong {
+    color: #cbd5e0;
+}
+
+/* ← AGREGAR ESTOS ESTILOS PARA EL TEXTO DE LOS DATOS */
+.col-sm-9 {
+    color: #ffffff;
+    font-weight: 500;
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border: none;
+    border-radius: 25px;
+    padding: 10px 25px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+}
+
+.btn-outline-danger {
+    border-radius: 25px;
+    padding: 10px 25px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}

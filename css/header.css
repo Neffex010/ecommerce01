@@ -1,0 +1,66 @@
+/* Estilos globales para header.php y base de la aplicación */
+body {
+    background: linear-gradient(135deg, #1a202c 0%, #2d3748 100%);
+    color: #e2e8f0;
+    min-height: 100vh;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.container-main {
+    min-height: calc(100vh - 120px);
+    padding-top: 20px;
+}
+
+/* Estilos para textos */
+.text-light {
+    color: #e2e8f0 !important;
+}
+
+.text-muted {
+    color: #a0aec0 !important;
+}
+
+/* Estilos para alerts */
+.alert {
+    border: none;
+    border-radius: 10px;
+    font-weight: 500;
+}
+
+.alert-danger {
+    background: linear-gradient(135deg, #fc8181 0%, #e53e3e 100%);
+    color: white;
+}
+
+.alert-success {
+    background: linear-gradient(135deg, #68d391 0%, #38a169 100%);
+    color: white;
+}
+
+.alert-warning {
+    background: linear-gradient(135deg, #faf089 0%, #d69e2e 100%);
+    color: #744210;
+}
+
+.alert-info {
+    background: linear-gradient(135deg, #63b3ed 0%, #4299e1 100%);
+    color: white;
+}
+
+/* Scrollbar personalizado */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #2d3748;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #4a5568;
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #718096;
+}

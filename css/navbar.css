@@ -1,0 +1,81 @@
+/* Estilos específicos para navbar.php */
+.navbar-brand {
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+.navbar-brand img {
+    transition: transform 0.3s ease;
+}
+
+.navbar-brand:hover img {
+    transform: scale(1.1);
+}
+
+.nav-link {
+    font-weight: 500;
+    transition: color 0.3s ease;
+    position: relative;
+}
+
+.nav-link:hover {
+    color: #63b3ed !important;
+}
+
+.nav-link.active {
+    color: #63b3ed !important;
+}
+
+.carrito-badge {
+    font-size: 0.7em;
+    transform: scale(0.9);
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+    0% { transform: scale(0.9); }
+    50% { transform: scale(1); }
+    100% { transform: scale(0.9); }
+}
+
+.dropdown-menu {
+    background-color: #2d3748;
+    border: 1px solid #4a5568;
+    border-radius: 10px;
+}
+
+.dropdown-item {
+    color: #e2e8f0;
+    transition: all 0.3s ease;
+}
+
+.dropdown-item:hover {
+    background-color: #4a5568;
+    color: #63b3ed;
+}
+
+.dropdown-divider {
+    border-color: #4a5568;
+}
+
+.btn-outline-light {
+    border-radius: 20px;
+    padding: 6px 16px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.btn-outline-light:hover {
+    transform: translateY(-1px);
+}
+
+.btn-success {
+    border-radius: 20px;
+    padding: 6px 16px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.btn-success:hover {
+    transform: translateY(-1px);
+}

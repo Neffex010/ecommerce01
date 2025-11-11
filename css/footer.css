@@ -1,0 +1,170 @@
+/* ===== FOOTER ===== */
+.site-footer {
+    background: linear-gradient(135deg, var(--oscuro) 0%, #0a0f1c 100%);
+    padding: var(--espacio-xl) 0 0;
+    position: relative;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.site-footer::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--naranja), transparent);
+}
+
+.footer-brand {
+    color: var(--amarillo);
+    font-size: 1.5rem;
+    font-weight: 800;
+    margin-bottom: var(--espacio-sm);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.footer-description {
+    color: var(--texto-gris);
+    font-size: 0.9rem;
+    line-height: 1.5;
+    margin-bottom: var(--espacio-md);
+}
+
+.social-links {
+    display: flex;
+    gap: var(--espacio-sm);
+    flex-wrap: wrap;
+}
+
+.social-link {
+    color: var(--texto-gris);
+    text-decoration: none;
+    font-size: 0.9rem;
+    padding: 8px 12px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: var(--radio-borde-sm);
+    transition: all var(--transicion-normal);
+    background: rgba(255, 255, 255, 0.05);
+}
+
+.social-link:hover {
+    color: var(--amarillo);
+    border-color: var(--amarillo);
+    background: rgba(250, 204, 21, 0.1);
+    transform: translateY(-2px);
+}
+
+.footer-title {
+    color: var(--texto-blanco);
+    font-size: 1.1rem;
+    font-weight: 700;
+    margin-bottom: var(--espacio-md);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.footer-links {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-link {
+    color: var(--texto-gris);
+    text-decoration: none;
+    display: block;
+    padding: 8px 0;
+    transition: all var(--transicion-normal);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.footer-link:hover {
+    color: var(--amarillo);
+    padding-left: 10px;
+    border-bottom-color: var(--amarillo);
+}
+
+.footer-contact {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.contact-item {
+    color: var(--texto-gris);
+    padding: 8px 0;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.contact-item:last-child {
+    border-bottom: none;
+}
+
+.footer-divider {
+    border-color: rgba(255, 255, 255, 0.1);
+    margin: var(--espacio-lg) 0 var(--espacio-md);
+}
+
+.footer-bottom {
+    padding: var(--espacio-md) 0;
+}
+
+.copyright {
+    color: var(--texto-gris);
+    font-size: 0.9rem;
+    margin-bottom: 5px;
+}
+
+.developer {
+    color: var(--texto-gris);
+    font-size: 0.8rem;
+}
+
+.developer strong {
+    color: var(--amarillo);
+}
+
+/* ===== BOTÓN FLOTANTE DE WHATSAPP ===== */
+.whatsapp-float {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    background: #25D366;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-size: 28px;
+    text-decoration: none;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.25);
+    z-index: 9999;
+    animation: whatsapp-pulse 1.5s infinite;
+}
+
+/* Animación tipo "pulse" para WhatsApp */
+@keyframes whatsapp-pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.12); }
+    100% { transform: scale(1); }
+}
+
+.whatsapp-float:hover {
+    transform: scale(1.18);
+    transition: 0.2s;
+    background: #1ebe5c;
+}
+
+/* Asegurar que el SVG del ícono de WhatsApp se vea bien */
+.whatsapp-float svg {
+    width: 32px;
+    height: 32px;
+    fill: white;
+}

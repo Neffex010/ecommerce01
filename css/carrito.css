@@ -1,0 +1,268 @@
+/* Estilos específicos para carrito.php */
+
+/* Fondo de la página */
+
+/* Contenedor principal */
+.cart-container {
+    max-width: 1400px;
+}
+
+/* Tarjetas */
+.cart-container .card {
+    background: linear-gradient(135deg, #2d3748 0%, #4a5568 100%) !important;
+    border: 1px solid #4a5568;
+    border-radius: 15px;
+}
+
+.cart-container .card-header {
+    border-bottom: 1px solid #4a5568;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border-radius: 15px 15px 0 0 !important;
+}
+
+.cart-container .card-body {
+    color: #e2e8f0 !important;
+}
+
+/* Textos y colores - ESPECÍFICOS PARA CARRITO */
+.cart-container .text-light {
+    color: #e2e8f0 !important;
+}
+
+.cart-container .text-dark {
+    color: #1a202c !important;
+}
+
+.cart-container .text-warning {
+    color: #f6e05e !important;
+}
+
+.cart-container .text-success {
+    color: #68d391 !important;
+}
+
+.cart-container .text-danger {
+    color: #fc8181 !important;
+}
+
+/* Formularios */
+.cart-container .form-control {
+    background-color: #4a5568;
+    border: 1px solid #718096;
+    color: #e2e8f0;
+    border-radius: 10px;
+}
+
+.cart-container .form-control:focus {
+    background-color: #4a5568;
+    border-color: #63b3ed;
+    color: #e2e8f0;
+    box-shadow: 0 0 0 0.2rem rgba(99, 179, 237, 0.25);
+}
+
+.cart-container .border-bottom {
+    border-bottom-color: #4a5568 !important;
+}
+
+/* Botones - ESPECÍFICOS PARA CARRITO */
+.cart-container .btn-success,
+.cart-container form .btn-success {
+    background: linear-gradient(135deg, #48bb78 0%, #38a169 100%);
+    border: none;
+    border-radius: 25px;
+    padding: 12px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.cart-container .btn-success:hover,
+.cart-container form .btn-success:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(72, 187, 120, 0.4);
+}
+
+.cart-container .btn-primary,
+.cart-container form .btn-primary {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border: none;
+    border-radius: 25px;
+    padding: 10px 20px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.cart-container .btn-primary:hover,
+.cart-container form .btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+}
+
+.cart-container .btn-outline-light {
+    border-radius: 25px;
+    padding: 8px 15px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.cart-container .btn-outline-light:hover {
+    background-color: #e2e8f0;
+    color: #1a202c;
+}
+
+.cart-container .btn-outline-danger {
+    border-radius: 25px;
+    padding: 8px 15px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+/* Badges - ESPECÍFICOS PARA CARRITO */
+.cart-container .badge {
+    font-size: 0.75em;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-weight: 600;
+}
+
+.cart-container .bg-warning {
+    background-color: #d69e2e !important;
+    color: #1a202c !important;
+}
+
+.cart-container .bg-primary {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+}
+
+.cart-container .bg-info {
+    background: linear-gradient(135deg, #3182ce 0%, #2c5aa0 100%) !important;
+}
+
+/* Alertas - ESPECÍFICOS PARA CARRITO */
+.cart-container .alert {
+    border: none;
+    border-radius: 10px;
+}
+
+.cart-container .alert-warning {
+    background: linear-gradient(135deg, #f6e05e 0%, #d69e2e 100%);
+    color: #1a202c;
+}
+
+.cart-container .alert-success {
+    background: linear-gradient(135deg, #68d391 0%, #38a169 100%);
+    color: #1a202c;
+}
+
+.cart-container .alert-danger {
+    background: linear-gradient(135deg, #fc8181 0%, #e53e3e 100%);
+    color: #1a202c;
+}
+
+.cart-container .alert-info {
+    background: linear-gradient(135deg, #63b3ed 0%, #3182ce 100%);
+    color: #1a202c;
+}
+
+/* Elementos sticky */
+.cart-container .sticky-top {
+    position: sticky;
+    top: 20px;
+}
+
+.cart-container .carrito-badge {
+    font-size: 0.7em;
+}
+
+/* Resto del CSS permanece igual pero dentro del contexto del carrito */
+.cart-container .img-fluid.rounded {
+    border-radius: 10px !important;
+}
+
+.cart-container .form-control-sm {
+    background-color: #2d3748 !important;
+    border: 1px solid #4a5568;
+    color: #e2e8f0;
+    width: 70px !important;
+    margin: 0 5px;
+}
+
+.cart-container .btn-outline-light.btn-sm {
+    border-radius: 8px;
+    padding: 4px 8px;
+}
+
+.cart-container .producto-actions {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.cart-container .cantidad-controls {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: nowrap;
+}
+
+.cart-container .cantidad-input-container {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.cart-container .btn-actualizar {
+    white-space: nowrap;
+    min-width: 40px;
+}
+
+.cart-container .btn-eliminar {
+    white-space: nowrap;
+    min-width: 40px;
+}
+
+.cart-container .row.align-items-center {
+    align-items: center !important;
+}
+
+/* Responsive para móviles */
+@media (max-width: 768px) {
+    .cart-container .producto-actions {
+        flex-direction: column;
+        gap: 15px;
+    }
+    
+    .cart-container .cantidad-controls {
+        justify-content: center;
+        width: 100%;
+    }
+    
+    .cart-container .eliminar-container {
+        width: 100%;
+        text-align: center;
+    }
+    
+    .cart-container .btn-eliminar {
+        width: 100%;
+        max-width: 200px;
+    }
+    
+    .cart-container .col-md-4:has(.producto-actions) {
+        margin-bottom: 15px;
+    }
+    
+    .cart-container .sticky-top {
+        position: relative;
+        top: 0;
+    }
+}
+
+/* Efectos de hover */
+.cart-container .card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.cart-container .card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}

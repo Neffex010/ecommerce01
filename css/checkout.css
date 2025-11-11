@@ -1,0 +1,84 @@
+/* Estilos específicos para checkout.php */
+body {
+    background-color: #2d3748; /* Un color oscuro */
+    color: #e2e8f0; /* Color de texto claro */
+}
+.card {
+    background-color: #2d3748 !important;
+    border: 1px solid #4a5568;
+}
+.card-header {
+    border-bottom: 1px solid #4a5568;
+}
+.form-control {
+    background-color: #4a5568;
+    border: 1px solid #718096;
+    color: #e2e8f0;
+}
+.form-control:focus {
+    background-color: #4a5568;
+    border-color: #63b3ed;
+    color: #e2e8f0;
+}
+.form-check-input:checked {
+    background-color: #4299e1;
+    border-color: #4299e1;
+}
+
+/* Estilos específicos del checkout */
+#tarjeta-info,
+#paypal-info,
+#transferencia-info {
+    transition: all 0.3s ease;
+}
+
+/* Estilos específicos para checkout.php */
+.card {
+    background-color: #2d3748 !important;
+    border: 1px solid #4a5568;
+}
+.card-header {
+    border-bottom: 1px solid #4a5568;
+}
+.form-control {
+    background-color: #4a5568;
+    border: 1px solid #718096;
+    color: #e2e8f0;
+}
+.form-control:focus {
+    background-color: #4a5568;
+    border-color: #63b3ed;
+    color: #e2e8f0;
+}
+.form-check-input:checked {
+    background-color: #4299e1;
+    border-color: #4299e1;
+}
+
+/* Estilos específicos del checkout */
+#tarjeta-info,
+#paypal-info,
+#transferencia-info {
+    transition: all 0.3s ease;
+}
+
+/* Asegurar que los textos se vean bien en el tema oscuro */
+.text-light {
+    color: #e2e8f0 !important;
+}
+
+/* Estilos para las alertas dentro del contexto oscuro */
+.alert-info {
+    background-color: #bee3f8;
+    border-color: #90cdf4;
+}
+
+.alert-warning {
+    background-color: #feebc8;
+    border-color: #fbd38d;
+}
+
+.alert-secondary {
+    background-color: #e2e8f0;
+    border-color: #cbd5e0;
+}
